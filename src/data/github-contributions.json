@@ -1,48 +1,9 @@
 {
   "login": "slading",
-  "fetchedAt": "2026-12-26T12:58:57.907Z",
+  "fetchedAt": "2026-12-27T13:13:08.699Z",
   "window": "last 12 months (GitHub contributions calendar)",
   "total": 176,
   "weeks": [
-    {
-      "days": [
-        {
-          "date": "2025-12-21",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "level": 0
-        }
-      ]
-    },
     {
       "days": [
         {
@@ -2066,6 +2027,15 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0,
+          "level": 0
+        }
+      ]
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-27",
           "count": 0,
           "level": 0
         }
